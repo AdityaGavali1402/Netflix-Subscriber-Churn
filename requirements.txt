@@ -1,5 +1,10 @@
+# Part 1: EDA (Python libraries)
 pandas
 numpy
 matplotlib
 seaborn
 jupyter
+
+# Part 2: SQL
+MySQL
+MySQL Workbench
