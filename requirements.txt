@@ -8,3 +8,10 @@ jupyter
 # Part 2: SQL
 MySQL
 MySQL Workbench
+
+# Part 3: Machine Learning
+scikit-learn
+imbalanced-learn
+xgboost
+joblib
+scipy
