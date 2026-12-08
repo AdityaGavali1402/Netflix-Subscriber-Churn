@@ -1,0 +1,35 @@
+{
+  "ranges": {
+    "Age": [
+      5.0,
+      70.0
+    ],
+    "Tenure_Months": [
+      0.0,
+      60.0
+    ],
+    "Watch_Hours": [
+      0.0,
+      105.9
+    ],
+    "Login_Frequency": [
+      0.0,
+      30.0
+    ],
+    "Satisfaction_Score": [
+      1.0,
+      5.0
+    ]
+  },
+  "plans": [
+    "Basic",
+    "Premium",
+    "Standard"
+  ],
+  "devices": [
+    "Laptop",
+    "Mobile",
+    "TV",
+    "Tablet"
+  ]
+}
