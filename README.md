@@ -349,30 +349,26 @@ netflix-subscriber-churn/
 │
 ├── README.md
 ├── requirements.txt
+├── .streamlit/
+│   └── config.toml
 │
 ├── data/
 │
 ├── Part-1-EDA/
-│   ├── README.md
-│   ├── Netflix_EDA_Project.ipynb
-│   └── Netflix_Churn_EDA_Final.pptx
-│
 ├── Part-2-SQL/
-│   ├── README.md
-│   ├── Netflix_churn_analysis.sql
-│   └── Netflix_SQL_Project.pptx
 │
-├── Part-3-Machine-Learning/
+├── Part-3-ML/
 │   ├── README.md
 │   ├── Netflix ML.ipynb
 │   ├── Netflix_Churn_ML.pptx
-│   ├── churn_model.joblib
-│   └── model_info.json
+│   └── app/
+│       ├── app.py
+│       ├── churn_model.joblib
+│       ├── model_info.json
+│       └── requirements.txt
 │
 ├── Part-4-Deep-Learning/
-│
 ├── Part-5-Excel/
-│
 └── Part-6-Power-BI/
 ```
 
