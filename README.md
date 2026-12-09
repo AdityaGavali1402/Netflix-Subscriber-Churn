@@ -314,6 +314,21 @@ The following files were generated:
 
 The saved model can be reused for future predictions and Streamlit application deployment.
 
+
+## 🚀 Live Streamlit Application
+
+The trained Machine Learning model has been deployed using Streamlit, allowing users to interact with the application and predict customer churn.
+
+**Try the live application here:**
+
+🔗 [Netflix Subscriber Churn Prediction – Live App]([YOUR_STREAMLIT_URL](https://netflix-subscriber-churn-bmruw6kfnsfgicdme7xfdz.streamlit.app/))
+
+### Application Features
+- Enter customer details through an interactive interface.
+- Predict whether a customer is likely to churn.
+- View the model's prediction based on customer information.
+
+
 ## Key Business Insights
 
 - Customer engagement and satisfaction are useful indicators for understanding churn behavior.
@@ -431,7 +446,7 @@ jupyter notebook
 - Experiment with neural network architectures.
 - Perform additional customer analysis using Microsoft Excel.
 - Develop an interactive Power BI dashboard.
-- Integrate Machine Learning predictions into a Streamlit application.
+- Enhance the deployed Streamlit application with additional features.
 - Explore advanced customer retention strategies.
 - Combine all stages into a complete end-to-end analytical workflow.
 
