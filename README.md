@@ -321,7 +321,7 @@ The trained Machine Learning model has been deployed using Streamlit, allowing u
 
 **Try the live application here:**
 
-🔗 [Netflix Subscriber Churn Prediction – Live App]((https://netflix-subscriber-churn-bmruw6kfnsfgicdme7xfdz.streamlit.app/))
+🔗 [Netflix Subscriber Churn Prediction – Live App](https://netflix-subscriber-churn-bmruw6kfnsfgicdme7xfdz.streamlit.app/)
 
 ### Application Features
 - Enter customer details through an interactive interface.
