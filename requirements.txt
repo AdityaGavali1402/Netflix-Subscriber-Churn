@@ -1,13 +1,15 @@
-# Part 1: EDA (Python libraries)
+# Part 1: EDA (Python Libraries)
 pandas
 numpy
 matplotlib
 seaborn
 jupyter
 
-# Part 2: SQL
-MySQL
-MySQL Workbench
+# Part 2: SQL (Database Connectivity)
+mysql-connector-python
+sqlalchemy
+
+# Note: MySQL and MySQL Workbench must be installed separately.
 
 # Part 3: Machine Learning
 scikit-learn
@@ -15,3 +17,6 @@ imbalanced-learn
 xgboost
 joblib
 scipy
+
+# Part 4: Deep Learning
+tensorflow
