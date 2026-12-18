@@ -9,8 +9,6 @@ jupyter
 mysql-connector-python
 sqlalchemy
 
-# Note: MySQL and MySQL Workbench must be installed separately.
-
 # Part 3: Machine Learning
 scikit-learn
 imbalanced-learn
