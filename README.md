@@ -23,7 +23,7 @@ The project uses a single Netflix subscriber churn dataset and gradually transfo
 | Part 1 | Exploratory Data Analysis (EDA) | ✅ Completed |
 | Part 2 | SQL Analysis | ✅ Completed |
 | Part 3 | Machine Learning | ✅ Completed |
-| Part 4 | Deep Learning | 🔄 Upcoming |
+| Part 4 | Deep Learning | ✅ Completed |
 | Part 5 | Excel Analysis | 🔄 Upcoming |
 | Part 6 | Power BI Dashboard | 🔄 Upcoming |
 
@@ -339,6 +339,112 @@ The trained Machine Learning model has been deployed using Streamlit, allowing u
 
 ---
 
+# 🧠 Part 4: Deep Learning
+
+## Problem Statement
+
+After developing and evaluating multiple Machine Learning models in Part 3, this stage explores Deep Learning for predicting Netflix subscriber churn.
+
+An Artificial Neural Network (ANN) is developed to identify customers who are likely to leave the subscription service based on their customer information, subscription details, viewing behavior, and satisfaction scores.
+
+The ANN is then compared with the Machine Learning models developed in Part 3 to understand its performance on the same test dataset.
+
+## Dataset Information
+
+- Dataset: `Netflix_Cleaned_Dataset.csv`
+- Records used for modelling: 1,152
+- Retained customers: 977
+- Churned customers: 175
+- Input features: 12
+- Target variable: `Churn`
+
+## Deep Learning Workflow
+
+The following steps were implemented:
+
+1. Loaded the cleaned Netflix dataset.
+2. Prepared the labelled customer records for model development.
+3. Separated input features and target variable.
+4. Designed an Artificial Neural Network architecture.
+5. Created two hidden layers with 16 and 8 neurons.
+6. Applied ReLU activation in the hidden layers.
+7. Used Dropout with a rate of 0.3 to help reduce overfitting.
+8. Added an output layer for binary classification.
+9. Trained the ANN for 100 epochs.
+10. Monitored training and validation loss.
+11. Tracked training and validation AUC.
+12. Evaluated the model using ROC-AUC, Precision, Recall, and F1-Score.
+13. Compared ANN performance with the Machine Learning models from Part 3.
+
+## Artificial Neural Network Architecture
+
+| Layer | Neurons | Activation | Additional Details |
+|---|---:|---|---|
+| Input Layer | 12 | — | Input features |
+| Hidden Layer 1 | 16 | ReLU | Dropout 0.3 |
+| Hidden Layer 2 | 8 | ReLU | Dropout 0.3 |
+| Output Layer | 1 | — | Binary classification |
+
+### Model Training
+
+- Model: Artificial Neural Network (ANN)
+- Hidden Layers: 2
+- Total Neurons: 37
+- Trainable Parameters: 353
+- Training Epochs: 100
+- Validation AUC: Approximately 0.72
+
+## Model Evaluation
+
+The ANN was evaluated using the following metrics:
+
+- ROC-AUC
+- Precision
+- Recall
+- F1-Score
+
+### Deep Learning Performance
+
+| Metric | ANN Result |
+|---|---:|
+| ROC-AUC | 0.616 |
+| Recall | 0.400 |
+| Precision | 0.187 |
+| F1-Score | 0.255 |
+
+## Machine Learning vs Deep Learning
+
+The ANN was compared with the previously developed Machine Learning models using the same test dataset and a classification threshold of 0.50.
+
+| Model | ROC-AUC | Recall | Precision | F1-Score |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 0.665 | 0.600 | 0.226 | 0.328 |
+| Tuned SVM | 0.671 | 0.629 | 0.237 | 0.344 |
+| Neural Network (ANN) | 0.616 | 0.400 | 0.187 | 0.255 |
+
+## Key Findings
+
+- The ANN achieved a validation AUC of approximately 0.72.
+- Its test ROC-AUC was 0.616.
+- Logistic Regression performed better than the ANN on the reported test metrics.
+- Deep Learning did not outperform the selected Machine Learning model in this experiment.
+- Model complexity does not always guarantee better prediction performance.
+
+## Key Learnings
+
+- Understanding Artificial Neural Network architecture.
+- Working with input, hidden, and output layers.
+- Understanding ReLU activation.
+- Using Dropout to help reduce overfitting.
+- Training neural networks using epochs.
+- Monitoring training and validation loss.
+- Understanding AUC during model training.
+- Comparing Machine Learning and Deep Learning approaches.
+
+The main takeaway was that traditional Machine Learning can sometimes perform better than Deep Learning, depending on the dataset and problem.
+
+---
+
 # 🛠️ Technology Stack
 
 | Category | Technologies |
@@ -348,12 +454,14 @@ The trained Machine Learning model has been deployed using Streamlit, allowing u
 | Data Visualization | Matplotlib, Seaborn |
 | Database | MySQL, MySQL Workbench |
 | Machine Learning | Scikit-learn, XGBoost |
+| Deep Learning | Artificial Neural Network (ANN) |
+| Neural Network Components | ReLU, Dropout, Input and Hidden Layers |
 | Data Preprocessing | LabelEncoder, StandardScaler |
 | Imbalanced Data Handling | Imbalanced-learn |
 | Model Evaluation | Confusion Matrix, Precision, Recall, F1-Score, ROC-AUC |
 | Model Saving | Joblib |
 | Development Environment | Jupyter Notebook |
-| Upcoming Technologies | Deep Learning, Microsoft Excel, Power BI |
+| Upcoming Technologies | Microsoft Excel, Power BI |
 
 ---
 
@@ -383,6 +491,12 @@ netflix-subscriber-churn/
 │       └── requirements.txt
 │
 ├── Part-4-Deep-Learning/
+│   ├── README.md
+│   ├── Netflix_DL.ipynb
+│   └── Netflix_Churn_DL.pptx
+│
+├── Part-5-Excel/
+└── Part-6-Power-BI/
 ├── Part-5-Excel/
 └── Part-6-Power-BI/
 ```
@@ -440,14 +554,23 @@ jupyter notebook
 
 ---
 
+## Part 4: Deep Learning
+
+1. Install the required Python libraries used in the notebook.
+2. Navigate to the `Part-4-Deep-Learning` folder.
+3. Make sure `Netflix_Cleaned_Dataset.csv` is available at the dataset path specified in the notebook.
+4. Open Jupyter Notebook:
+
+```bash
+jupyter notebook
+
 # 🔮 Future Enhancements
 
-- Implement Deep Learning models for customer churn prediction.
-- Experiment with neural network architectures.
 - Perform additional customer analysis using Microsoft Excel.
 - Develop an interactive Power BI dashboard.
 - Enhance the deployed Streamlit application with additional features.
 - Explore advanced customer retention strategies.
+- Experiment with improved Machine Learning and Deep Learning architectures.
 - Combine all stages into a complete end-to-end analytical workflow.
 
 ---
