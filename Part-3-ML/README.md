@@ -336,6 +336,20 @@ These files can be reused in a Streamlit application for predicting customer chu
 
 ---
 
+🚀 Live Streamlit Application
+The trained Machine Learning model has been deployed using Streamlit, allowing users to interact with the application and predict customer churn.
+
+Try the live application here:
+
+🔗 Netflix Subscriber Churn Prediction – Live App
+
+Application Features
+Enter customer details through an interactive interface.
+Predict whether a customer is likely to churn.
+View the model's prediction based on customer information.
+
+---
+
 ## 💡 Key Business Insights
 
 - Customer engagement and satisfaction are useful indicators for understanding churn patterns.
